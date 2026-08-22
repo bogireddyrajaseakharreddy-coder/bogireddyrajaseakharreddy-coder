@@ -1,21 +1,98 @@
-# 💫 About Me:
-# 👋 Hi, I'm Rajaseakhar Reddy Bogireddy<br><br>#### ☁️ Salesforce Developer | Agentforce | Salesforce AI | CRM Development & Automation<br><br>Salesforce Developer with 3+ years of experience in Salesforce development, administration, customization, automation, integrations, and AI-powered CRM solutions.<br><br>Passionate about building scalable Salesforce solutions and exploring AI, Agentforce, and Data Cloud to create intelligent CRM experiences.<br><br>---<br><br>### 👨‍💻 About Me<br><br>💼 3+ Years Salesforce Experience &nbsp; ☁️ Sales Cloud & Service Cloud &nbsp; 📦 Salesforce CPQ & Data Cloud<br><br>🤖 Agentforce & Salesforce AI &nbsp; ⚡ Apex, LWC, Aura & Flows &nbsp; 🔗 REST & SOAP APIs<br><br>🗄️ SQL, SOQL & SOSL &nbsp; 🛠️ VS Code, Salesforce CLI, Git, GitHub & Postman<br><br>🎓 MSc Advanced Computer Science with Artificial Intelligence — University of Strathclyde<br><br>---<br><br>### ☁️ Salesforce Skills<br><br>#### 💻 Development<br><br>⚡ Apex Development &nbsp; 🔥 Apex Triggers &nbsp; 🧩 Lightning Web Components (LWC)<br><br>🔷 Aura Components &nbsp; 📄 Visualforce &nbsp; 🔄 Salesforce Flows<br><br>🖥️ Screen Flows &nbsp; ⚙️ Record-Triggered Flows &nbsp; ✅ Validation Rules<br><br>🔐 Approval Processes &nbsp; 🗂️ Custom Objects & Fields &nbsp; 📝 Custom Metadata<br><br>⚙️ Custom Settings &nbsp; 📦 Order Management &nbsp; 🎨 SLDS<br><br>#### ☁️ Salesforce Clouds<br><br>☁️ Sales Cloud &nbsp; 🛠️ Service Cloud &nbsp; 📦 Salesforce CPQ<br><br>🌐 Salesforce Data Cloud &nbsp; 🤖 Agentforce<br><br>#### 👨‍💼 Administration<br><br>👤 User Management &nbsp; 🔐 Profiles & Permission Sets &nbsp; 👥 Roles & Sharing<br><br>📐 Page Layouts &nbsp; 🏷️ Record Types &nbsp; 📊 Reports & Dashboards<br><br>📧 Email Services &nbsp; 💾 Data Management &nbsp; 🔄 Automation<br><br>---<br><br>### 💻 Languages & Data<br><br>☕ Java &nbsp; 🟨 JavaScript &nbsp; 🌐 HTML5 &nbsp; 🎨 CSS3 &nbsp; 🗄️ SQL<br><br>⚡ Apex &nbsp; 🔎 SOQL &nbsp; 🔍 SOSL &nbsp; 🎨 SLDS<br><br>---<br><br>### 🔗 Integration & APIs<br><br>🌐 REST API &nbsp; 🔌 SOAP API &nbsp; 📋 WSDL<br><br>🔗 Third-Party API Integration &nbsp; ☁️ Salesforce Integration<br><br>🔄 Data Integration &nbsp; 📤 Data Migration &nbsp; 🧪 API Testing<br><br>---<br><br>### 🛠️ Tools & Technologies<br><br>💻 VS Code &nbsp; 🧩 Salesforce Extension Pack &nbsp; ⚡ Salesforce CLI<br><br>🛠️ Developer Console &nbsp; ⚡ Lightning Studio &nbsp; 🔧 Workbench<br><br>📦 Data Loader &nbsp; 🔍 Salesforce Inspector &nbsp; 🎓 Salesforce Trailhead<br><br>📮 Postman &nbsp; 🌐 Chrome DevTools &nbsp; 🌿 Git &nbsp; 🐙 GitHub<br><br>---<br><br>### 🤖 AI & Emerging Technologies<br><br>🤖 Salesforce Agentforce &nbsp; ☁️ Salesforce Data Cloud &nbsp; 🧠 Salesforce AI<br><br>✨ Generative AI &nbsp; 💡 AI-Powered CRM &nbsp; ⚙️ Intelligent Automation<br><br>🧠 AI Agents &nbsp; 🪄 Prompt Engineering<br><br>---<br><br>### 🏆 Salesforce Certifications<br><br>🏅 Platform Developer I &nbsp; 🏅 Salesforce Administrator<br><br>🏅 Platform App Builder &nbsp; 🏅 Data Cloud Consultant<br><br>🏅 Salesforce AI Associate &nbsp; 🏅 Salesforce AI Specialist<br><br>---<br><br>### 🌟 Salesforce Trailblazer<br><br>🎓 [View My Salesforce Trailblazer Profile](https://www.salesforce.com/trailblazer/brajaseakhar)<br><br>---<br><br>### 🚀 Current Focus<br><br>🤖 Salesforce Agentforce &nbsp; ☁️ Salesforce Data Cloud &nbsp; 🧠 Generative AI<br><br>⚡ AI-Powered CRM &nbsp; 🔄 Intelligent Automation<br><br>💻 Advanced Salesforce Development &nbsp; 🔗 Salesforce Integrations<br><br>---<br><br>### 📂 Featured Projects<br><br>#### 🐕 Dog Emotion Detection<br><br>Deep learning project comparing EfficientNet and a YOLO-enhanced object-localisation pipeline for canine emotion recognition.<br><br>🐍 Python &nbsp; 🧠 TensorFlow &nbsp; ⚡ EfficientNet &nbsp; 🎯 YOLOv8 &nbsp; 👁️ Computer Vision<br><br>#### ☁️ Salesforce Development Projects<br><br>⚡ Apex Development &nbsp; 🧩 Lightning Web Components &nbsp; 🔄 Salesforce Flows<br><br>☁️ Sales Cloud &nbsp; 🛠️ Service Cloud &nbsp; 📦 Salesforce CPQ<br><br>🌐 REST API Integrations &nbsp; ⚙️ Salesforce Automation<br><br>---<br><br>### 🎓 Education<br><br>🎓 **MSc Advanced Computer Science with Artificial Intelligence**<br><br>University of Strathclyde, United Kingdom 🇬🇧<br><br>---<br><br>### 🤝 Let's Connect<br><br>💼 [LinkedIn](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) &nbsp; 🎓 [Trailblazer](https://www.salesforce.com/trailblazer/brajaseakhar) &nbsp; 🐙 [GitHub](https://github.com/bogireddyrajaseakharreddy)<br><br>📧 bogireddysfdc@gmail.com<br><br>---<br><br>⭐ Thanks for visiting my profile!
+<div align="center">
 
+👋 <b>Hi, I'm Rajaseakhar Reddy Bogireddy</b>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bogireddysfdc@gmail.com) 
+☁️ <b>Salesforce Developer | Agentforce | Salesforce AI | CRM Development & Automation</b>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Salesforce Developer with 3+ years of experience in development, administration,
+customization, automation, integrations and AI-powered CRM solutions.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bogireddyrajaseakharreddy-coder&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Passionate about building scalable Salesforce solutions using Salesforce Development,
+Agentforce, Data Cloud and intelligent automation.
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=bogireddyrajaseakharreddy-coder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<b>👨‍💻 About Me</b>
+
+💼 3+ Years Salesforce Experience &nbsp; ☁️ Sales Cloud & Service Cloud &nbsp; 📦 Salesforce CPQ & Data Cloud  
+🤖 Agentforce & Salesforce AI &nbsp; ⚡ Apex, LWC, Aura & Flows &nbsp; 🔗 REST & SOAP APIs  
+🗄️ SQL, SOQL & SOSL &nbsp; 🛠️ VS Code, Salesforce CLI, Git, GitHub & Postman  
+🎓 MSc Advanced Computer Science with Artificial Intelligence — University of Strathclyde
+
+<b>☁️ Salesforce Skills</b>
+
+⚡ Apex Development &nbsp; 🔥 Apex Triggers &nbsp; 🧩 Lightning Web Components (LWC) &nbsp; 🔷 Aura  
+📄 Visualforce &nbsp; 🔄 Salesforce Flows &nbsp; 🖥️ Screen Flows &nbsp; ⚙️ Record-Triggered Flows  
+✅ Validation Rules &nbsp; 🔐 Approval Processes &nbsp; 🗂️ Custom Objects & Fields &nbsp; 📝 Custom Metadata  
+⚙️ Custom Settings &nbsp; 📦 Order Management &nbsp; 🎨 SLDS  
+☁️ Sales Cloud &nbsp; 🛠️ Service Cloud &nbsp; 📦 Salesforce CPQ &nbsp; 🌐 Data Cloud &nbsp; 🤖 Agentforce  
+👤 User Management &nbsp; 🔐 Profiles & Permission Sets &nbsp; 👥 Roles & Sharing  
+📐 Page Layouts &nbsp; 🏷️ Record Types &nbsp; 📊 Reports & Dashboards &nbsp; 💾 Data Management
+
+<b>🔗 Integration & APIs</b>
+
+🌐 REST API &nbsp; 🔌 SOAP API &nbsp; 📋 WSDL &nbsp; 🔗 Third-Party Integrations  
+☁️ Salesforce Integration &nbsp; 🔄 Data Integration &nbsp; 📤 Data Migration &nbsp; 🧪 API Testing
+
+<b>💻 Languages & Data</b>
+
+⚡ Apex &nbsp; 🟨 JavaScript &nbsp; ☕ Java &nbsp; 🌐 HTML5 &nbsp; 🎨 CSS3  
+🔎 SOQL &nbsp; 🔍 SOSL &nbsp; 🗄️ SQL &nbsp; 🎨 SLDS
+
+<b>🛠️ Tools & Technologies</b>
+
+💻 VS Code &nbsp; ⚡ Salesforce CLI &nbsp; 🧩 Salesforce Extension Pack &nbsp; 🛠️ Developer Console  
+🔧 Workbench &nbsp; 📦 Data Loader &nbsp; 🔍 Salesforce Inspector &nbsp; 🎓 Trailhead  
+📮 Postman &nbsp; 🌐 Chrome DevTools &nbsp; 🌿 Git &nbsp; 🐙 GitHub
+
+<b>🤖 AI & Emerging Technologies</b>
+
+🤖 Salesforce Agentforce &nbsp; ☁️ Salesforce Data Cloud &nbsp; 🧠 Salesforce AI  
+✨ Generative AI &nbsp; 💡 AI-Powered CRM &nbsp; ⚙️ Intelligent Automation  
+🧠 AI Agents &nbsp; 🪄 Prompt Engineering
+
+<b>🏆 Salesforce Certifications</b>
+
+🏅 Platform Developer I &nbsp; 🏅 Salesforce Administrator &nbsp; 🏅 Platform App Builder  
+🏅 Data Cloud Consultant &nbsp; 🏅 Salesforce AI Associate &nbsp; 🏅 Salesforce AI Specialist
+
+<b>🌟 Salesforce Trailblazer</b>
+
+🎓 <a href="https://www.salesforce.com/trailblazer/brajaseakhar">View Trailblazer Profile</a>
+
+<b>🚀 Current Focus</b>
+
+🤖 Agentforce &nbsp; ☁️ Data Cloud &nbsp; 🧠 Generative AI &nbsp; ⚡ AI-Powered CRM  
+🔄 Intelligent Automation &nbsp; 💻 Advanced Salesforce Development &nbsp; 🔗 Salesforce Integrations
+
+<b>📂 Featured Projects</b>
+
+🐕 <b>Dog Emotion Detection</b>  
+Deep learning project comparing EfficientNet with a YOLOv8-enhanced object-localisation pipeline.
+
+🐍 Python &nbsp; 🧠 TensorFlow &nbsp; ⚡ EfficientNet &nbsp; 🎯 YOLOv8 &nbsp; 👁️ Computer Vision
+
+☁️ <b>Salesforce Development Projects</b>  
+⚡ Apex &nbsp; 🧩 LWC &nbsp; 🔄 Flows &nbsp; ☁️ Sales Cloud &nbsp; 🛠️ Service Cloud  
+📦 Salesforce CPQ &nbsp; 🌐 REST API Integrations &nbsp; ⚙️ Salesforce Automation
+
+<b>🎓 Education</b>
+
+🎓 MSc Advanced Computer Science with Artificial Intelligence  
+University of Strathclyde, United Kingdom 🇬🇧
+
+<b>🤝 Let's Connect</b>
+
+💼 <a href="https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397">LinkedIn</a>
+&nbsp; 🎓 <a href="https://www.salesforce.com/trailblazer/brajaseakhar">Trailblazer</a>
+&nbsp; 🐙 <a href="https://github.com/bogireddyrajaseakharreddy">GitHub</a>
+
+📧 bogireddysfdc@gmail.com
+
+<div align="center">
+
+⭐ <b>Thanks for visiting my profile!</b>
+
+</div>
