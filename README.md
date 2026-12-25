@@ -27,18 +27,30 @@ I design and build Salesforce applications end to end: data model, Apex services
 
 ## <img src="assets/h-experience.svg" alt="Salesforce experience" height="42">
 
-**Salesforce Developer** · Clyde Ventures, United Kingdom
-<br><sub>Client project: a UK electricity network company</sub>
+### Salesforce Developer · Clyde Ventures
 
-- Building Salesforce features for creating and recording outages
-- Integrating Salesforce with operational systems and SharePoint to bring in outage data
+![Nov 2026 – Present: 2 months](https://img.shields.io/badge/Nov%202026%20%E2%80%93%20Present-2%20months-0F766E?style=for-the-badge&labelColor=1B1464) ![Client: SP Energy Networks](https://img.shields.io/badge/Client-SP%20Energy%20Networks-1D4ED8?style=for-the-badge&labelColor=1B1464)
+
+**Project: District Outage Planning (DOP)** · United Kingdom
+
+- Building features for creating outages, using Sales Cloud, Service Cloud, Field Service and Experience Cloud
+- Integrating Salesforce with PowerOn and SharePoint to bring in outage data
 - Releasing changes from the development sandbox to UAT through a Copado CI/CD pipeline
 
-**Salesforce Administrator & Developer** · Smartwaves Innovations Private Limited, India
+![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-0F766E?style=flat-square) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-0F766E?style=flat-square) ![Field Service](https://img.shields.io/badge/Field%20Service-0F766E?style=flat-square) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-0F766E?style=flat-square) ![PowerOn](https://img.shields.io/badge/PowerOn-0F766E?style=flat-square) ![SharePoint](https://img.shields.io/badge/SharePoint-0F766E?style=flat-square) ![Copado](https://img.shields.io/badge/Copado-0F766E?style=flat-square)
 
-- Worked on Salesforce AI and CPQ projects using Apex, LWC, Aura and Flow
+### Salesforce Developer · Smartwaves Innovations Private Limited
+
+![Mar 2022 – Aug 2025: 3 years 6 months](https://img.shields.io/badge/Mar%202022%20%E2%80%93%20Aug%202025-3%20years%206%20months-C2410C?style=for-the-badge&labelColor=1B1464)
+
+**Salesforce development and administration** · India
+
+- Worked on Salesforce AI and CPQ projects across Sales Cloud and Service Cloud, using Apex, LWC, Aura, Visualforce and Flow
 - Built REST and SOAP integrations, including Salesforce to SAP
-- Handled administration, data migration and data quality, user support and releases
+- Managed security and configuration: profiles, permission sets, roles, sharing rules, record types and validation rules
+- Handled data migration and data quality, testing, releases and production support
+
+![Apex](https://img.shields.io/badge/Apex-C2410C?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-C2410C?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-C2410C?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-C2410C?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-C2410C?style=flat-square) ![REST](https://img.shields.io/badge/REST-C2410C?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-C2410C?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-C2410C?style=flat-square)
 
 ## <img src="assets/h-certs.svg" alt="Salesforce certifications" height="42">
 
