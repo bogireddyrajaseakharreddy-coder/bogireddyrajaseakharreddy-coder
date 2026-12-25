@@ -35,12 +35,12 @@ I design and build Salesforce applications end to end: data model, Apex services
 
 Moving outage planning from a manual, legacy application to Salesforce, for planned maintenance and for unplanned events such as storms.
 
-- **Outage management:** building planned and unplanned outage creation with automated approvals, using Apex, Java and JavaScript
-- **Customer letters:** generating letters in Salesforce that warn homes and businesses before a planned outage, each matched to the right template
-- **Priority customers:** covering people on the Priority Services Register (PSR), such as those with health conditions, older people and families with young children
-- **Integration:** bringing in outage data from PowerOn through middleware, along with customer data, over REST and SOAP APIs
-- **Document storage:** saving letters to SharePoint to keep Salesforce storage costs down
-- **Platform and delivery:** Sales Cloud, Service Cloud, Field Service (FSL) and Experience Cloud, released through Copado CI/CD pipelines, with Jira and Confluence
+- ⚡ **Outage management:** building planned and unplanned outage creation with automated approvals, using Apex, Java and JavaScript
+- 📨 **Customer letters:** generating letters in Salesforce that warn homes and businesses before a planned outage, each matched to the right template
+- 💙 **Priority customers:** covering people on the Priority Services Register (PSR), such as those with health conditions, older people and families with young children
+- 🔗 **Integration:** bringing in outage data from PowerOn through middleware, along with customer data, over REST and SOAP APIs
+- 📁 **Document storage:** saving letters to SharePoint to keep Salesforce storage costs down
+- 🚀 **Platform and delivery:** Sales Cloud, Service Cloud, Field Service (FSL) and Experience Cloud, released through Copado CI/CD pipelines, with Jira and Confluence
 
 <p align="center"><img src="assets/flow-dop.svg" alt="Outage process: planned or unplanned outage, created in Salesforce, approved, customer letters generated, letters saved to SharePoint" width="560"></p>
 
@@ -52,10 +52,10 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 
 **Salesforce development and administration** · India
 
-- Worked on Salesforce AI and CPQ projects across Sales Cloud and Service Cloud, using Apex, LWC, Aura, Visualforce and Flow
-- Built REST and SOAP integrations, including Salesforce to SAP
-- Managed security and configuration: profiles, permission sets, roles, sharing rules, record types and validation rules
-- Handled data migration and data quality, testing, releases and production support
+- 🤖 **AI and CPQ:** worked on Salesforce AI and CPQ projects across Sales Cloud and Service Cloud, using Apex, LWC, Aura, Visualforce and Flow
+- 🔗 **Integration:** built REST and SOAP integrations, including Salesforce to SAP
+- 🔐 **Security and configuration:** managed profiles, permission sets, roles, sharing rules, record types and validation rules
+- 📊 **Data and delivery:** handled data migration and data quality, testing, releases and production support
 
 ![Apex](https://img.shields.io/badge/Apex-C2410C?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-C2410C?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-C2410C?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-C2410C?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-C2410C?style=flat-square) ![REST](https://img.shields.io/badge/REST-C2410C?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-C2410C?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-C2410C?style=flat-square)
 
