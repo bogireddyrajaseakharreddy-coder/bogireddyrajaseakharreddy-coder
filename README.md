@@ -165,6 +165,28 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 
 ![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-0F766E?style=flat-square) ![Apex](https://img.shields.io/badge/Apex-0F766E?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-0F766E?style=flat-square) ![Named Credentials](https://img.shields.io/badge/Named%20Credentials-0F766E?style=flat-square)
 
+### [RepairDesk AI](https://github.com/bogireddyrajaseakharreddy-coder/repairdesk-ai)
+
+**Reads a tenant's repair message, works out how urgent it is and sends it to the right team.**
+
+**Problem:** a gas leak can wait in the same list as a dripping tap until someone reads every message.
+
+**Solution:** an AI model written in Apex suggests the repair type and urgency, safety rules check for danger, and a Flow sends the case to the right queue.
+
+<p align="center"><a href="https://github.com/bogireddyrajaseakharreddy-coder/repairdesk-ai"><img src="assets/flow-repairdesk.svg" alt="RepairDesk AI flow chart: a message arrives, a Flow starts, the AI model suggests, safety rules check, then the case goes to the emergency queue, the right repair team or a review queue. An officer confirms and the AI learns at night" width="560"></a></p>
+
+**Design decisions**
+
+- **Rules can only raise urgency.** The AI can never talk down a gas smell or a flood.
+- **Not sure means ask.** Below 80% confidence, a person chooses the type.
+- **No learning from its own guesses.** It retrains only on cases an officer has checked.
+
+**Tested:** 9 Apex tests passing, including a 200-case bulk test.
+
+![Apex](https://img.shields.io/badge/Apex-B45309?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-B45309?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-B45309?style=flat-square) ![Custom Metadata](https://img.shields.io/badge/Custom%20Metadata-B45309?style=flat-square) ![Queues](https://img.shields.io/badge/Queues-B45309?style=flat-square) ![Permission Sets](https://img.shields.io/badge/Permission%20Sets-B45309?style=flat-square)
+
+<sub>Prototype built in a Developer Edition org with made-up data.</sub>
+
 ### Also building
 
 - **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. ![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1D4ED8?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-1D4ED8?style=flat-square)
