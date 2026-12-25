@@ -8,7 +8,7 @@
 
 [![LinkedIn: Connect](https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&labelColor=1B1464)](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397)
 [![Trailblazer: Double Star Ranger](https://img.shields.io/badge/Trailblazer-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464)](https://www.salesforce.com/trailblazer/brajaseakhar)
-[![Email: Contact me](https://img.shields.io/badge/Email-Contact%20me-BE185D?style=for-the-badge&labelColor=1B1464)](mailto:bogireddysfdc@gmail.com)
+[![Email: Contact me](https://img.shields.io/badge/Email-Contact%20me-BE185D?style=for-the-badge&labelColor=1B1464)](mailto:bogireddyrajaseakharreddy@gmail.com)
 
 ![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-1D4ED8?style=for-the-badge) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-BE185D?style=for-the-badge) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-6D28D9?style=for-the-badge) ![Field Service](https://img.shields.io/badge/Field%20Service-C2410C?style=for-the-badge) ![Data 360](https://img.shields.io/badge/Data%20360-0F766E?style=for-the-badge) ![Agentforce](https://img.shields.io/badge/Agentforce-15803D?style=for-the-badge)
 
@@ -20,7 +20,7 @@
 
 🤖 Before that, I spent 3 years 6 months at **Smartwaves** in India on Salesforce AI and CPQ projects, including Salesforce to SAP integration.
 
-📩 **Hiring for a Salesforce role?** [Message me on LinkedIn](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) or [email me](mailto:bogireddysfdc@gmail.com).
+📩 **Hiring for a Salesforce role?** [Message me on LinkedIn](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) or [email me](mailto:bogireddyrajaseakharreddy@gmail.com).
 
 <p align="center">
 <img src="assets/s-years.svg" alt="3y 8m Salesforce experience" width="165">
