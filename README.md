@@ -24,7 +24,7 @@
 
 <p align="center">
 <img src="assets/s-years.svg" alt="3y 8m Salesforce experience" width="165">
-<img src="assets/s-certs.svg" alt="6 certifications earned" width="165">
+<img src="assets/s-certs.svg" alt="8 certifications earned" width="165">
 <img src="assets/s-super.svg" alt="17 Trailhead superbadges" width="165">
 <img src="assets/s-badges.svg" alt="210 Trailhead badges" width="165">
 </p>
@@ -65,7 +65,7 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 
 ![Apex](https://img.shields.io/badge/Apex-C2410C?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-C2410C?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-C2410C?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-C2410C?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-C2410C?style=flat-square) ![REST](https://img.shields.io/badge/REST-C2410C?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-C2410C?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-C2410C?style=flat-square)
 
-## <img src="assets/h-certs.svg" alt="Salesforce certifications" height="42">
+## <img src="assets/h-certs.svg" alt="Certifications" height="42">
 
 | Salesforce certification | Date |
 |---|---|
@@ -75,6 +75,11 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 | **Platform App Builder** | ![Mar 2023](https://img.shields.io/badge/Mar%202023-BE185D?style=flat-square) |
 | **Platform Developer (Platform Developer I)** | ![Oct 2022](https://img.shields.io/badge/Oct%202022-C2410C?style=flat-square) |
 | **AI Associate** | ![Nov 2024 – Feb 2026](https://img.shields.io/badge/Nov%202024%20%E2%80%93%20Feb%202026-15803D?style=flat-square) |
+
+| Copado certification | Date |
+|---|---|
+| **Copado AI Certified Professional** | ![Dec 2026](https://img.shields.io/badge/Dec%202026-0369A1?style=flat-square) |
+| **Copado Data 360 Certified Professional** | ![Dec 2026](https://img.shields.io/badge/Dec%202026-6D28D9?style=flat-square) |
 
 ![Trailhead: Double Star Ranger](https://img.shields.io/badge/Trailhead-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464) ![Points: 176,000+](https://img.shields.io/badge/Points-176%2C000%2B-C2410C?style=for-the-badge&labelColor=1B1464)
 
