@@ -15,7 +15,7 @@
 I design and build Salesforce applications end to end: data model, Apex services, Lightning Web Components, integrations and releases. My current focus is AI that works inside real business rules. It shows its evidence, stays within its permissions, and leaves the final decision to a person.
 
 <p align="center">
-<img src="assets/s-years.svg" alt="3.5 years in Salesforce" width="165">
+<img src="assets/s-years.svg" alt="3y 8m Salesforce experience" width="165">
 <img src="assets/s-certs.svg" alt="6 certifications earned" width="165">
 <img src="assets/s-super.svg" alt="17 Trailhead superbadges" width="165">
 <img src="assets/s-badges.svg" alt="210 Trailhead badges" width="165">
