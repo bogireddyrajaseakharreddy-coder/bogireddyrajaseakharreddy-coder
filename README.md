@@ -26,7 +26,7 @@
 <img src="assets/s-years.svg" alt="3y 8m Salesforce experience" width="165">
 <img src="assets/s-certs.svg" alt="8 certifications earned" width="165">
 <img src="assets/s-super.svg" alt="17 Trailhead superbadges" width="165">
-<img src="assets/s-badges.svg" alt="210 Trailhead badges" width="165">
+<img src="assets/s-badges.svg" alt="210+ Trailhead badges" width="165">
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%" height="8">
