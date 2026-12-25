@@ -16,47 +16,37 @@ I build Salesforce solutions with Apex, LWC and Flow, and AI features that expla
 
 ---
 
-## 🚀 Featured projects
+## ⚡ Featured project: [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+
+**A Salesforce-native AI operations assistant for utilities.** It scores grid asset risk, triages overdue customer cases and answers questions with cited evidence. It proposes actions, and a person decides.
+
+[![GridMind AI console showing asset risk scores](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/01-console.jpg)](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+
+| 90 / 90 | 68 / 68 | 16 | 200 |
+|:---:|:---:|:---:|:---:|
+| Apex tests passing | AI evaluation cases passed | allowlisted AI tools | sensor events in one transaction |
+
+- **Multi-agent chat:** a supervisor agent routes each question to specialist agents, and every answer shows its trace.
+- **RAG with citations:** answers come only from approved documents, or it says there is no approved source.
+- **Safety by design:** control requests and prompt injections are refused, and changes need a person to confirm.
+- **Agentforce agent:** summarises risk and pending approvals with read-only actions.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### ⚡ [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
-
-[![GridMind AI console](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/01-console.jpg)](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
-
-A Salesforce-native AI operations assistant for utilities. It scores grid asset risk, proposes maintenance for a supervisor to approve, and answers questions with cited evidence.
-
-- Multi-agent chat with RAG citations, plus an Agentforce agent
-- 90 Apex tests passing, 68/68 AI evaluation cases passed
-- Prototype on synthetic data
-
-`Apex` `LWC` `Platform Events` `Agentforce` `Claude`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [TrustLayer AI](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai)
-
-[![TrustLayer AI dashboard](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/trustlayer-ai/HEAD/docs/screenshots/01_overview.png)](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai)
-
-A policy gateway for AI-agent tool calls. Every action is allowed, denied or sent to a human before it runs, and every step is audited.
-
-- Risk scoring, PII masking and one-time approvals
-- 51 backend tests and 14 Apex tests passing
-- Reviewers can approve inside Salesforce
-
-`Python` `FastAPI` `SQLite` `Apex` `LWC`
-
-</td>
+<td width="50%"><a href="https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai"><img src="https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/14-chat-rag-citations.jpg" alt="AI chat answer with citations"></a><br><sub>AI chat with cited sources</sub></td>
+<td width="50%"><a href="https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai"><img src="https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/12-governance-overview.jpg" alt="AI governance dashboard"></a><br><sub>AI governance and evaluation</sub></td>
 </tr>
 </table>
 
-**Also**
+`Apex` `LWC` `Platform Events` `Agentforce` `Salesforce Models API` `Claude`
 
+<sub>Prototype built in a Developer Edition org with synthetic data.</sub>
+
+### More projects
+
+- 🛡️ **[TrustLayer AI](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai):** a policy gateway that allows, denies or escalates AI-agent tool calls before they run. 51 backend and 14 Apex tests passing. `Python` `FastAPI` `Apex` `LWC`
 - 🤖 **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. `Python` `LangGraph` `Next.js`
-- 🐕 **Dog Emotion Detection**: a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. `TensorFlow` `YOLOv8`
+- 🐕 **Dog Emotion Detection:** a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. `TensorFlow` `YOLOv8`
 
 ## 💼 Experience
 
