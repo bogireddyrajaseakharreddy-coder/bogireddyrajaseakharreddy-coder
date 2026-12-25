@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Hi, I'm Rajaseakhar Reddy Bogireddy. Salesforce and AI, built to be trusted." width="100%">
 
-### Salesforce Developer · Agentforce · Data Cloud · AI
+### Salesforce Developer & Administrator · Agentforce · Data 360 · AI
 
 📍 Glasgow, Scotland, UK &nbsp;·&nbsp; 🎓 MSc Advanced Computer Science with AI
 
@@ -14,7 +14,7 @@
 
 </div>
 
-👋 I'm a Salesforce Developer in Glasgow with **3 years 8 months** of experience building with Apex, Lightning Web Components, Flow and integrations.
+👋 I'm a Salesforce Developer and certified Administrator in Glasgow with **3 years 8 months** of experience across Apex, Lightning Web Components, Flow, integrations and platform administration.
 
 ⚡ I currently work at **Clyde Ventures** on District Outage Planning (DOP), a project moving outage planning into Salesforce for **SP Energy Networks**. We automate outage approvals, generate the letters that warn customers before planned outages, and integrate Salesforce with PowerOn and SharePoint.
 
@@ -42,6 +42,7 @@
 Moving outage planning from a manual, legacy application to Salesforce, for planned maintenance and for unplanned events such as storms.
 
 - ⚡ **Outage management:** building planned and unplanned outage creation with automated approvals, using Apex, Java and JavaScript
+- 🛠️ **Administration:** configuring Flows, Lightning record pages, page layouts, validation rules, approval processes and permission sets
 - 📨 **Customer letters:** generating letters in Salesforce that warn homes and businesses before a planned outage, each matched to the right template
 - 💙 **Priority customers:** covering people on the Priority Services Register (PSR), such as those with health conditions, older people and families with young children
 - 🔗 **Integration:** bringing in outage data from PowerOn through middleware, along with customer data, over REST and SOAP APIs
@@ -60,10 +61,12 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 
 - 🤖 **AI and CPQ:** worked on Salesforce AI and CPQ projects across Sales Cloud and Service Cloud, using Apex, LWC, Aura, Visualforce and Flow
 - 🔗 **Integration:** built REST and SOAP integrations, including Salesforce to SAP
-- 🔐 **Security and configuration:** managed profiles, permission sets, roles, sharing rules, record types and validation rules
-- 📊 **Data and delivery:** handled data migration and data quality, testing, releases and production support
+- 🔐 **Users and security:** managed profiles, permission sets, roles and sharing rules
+- 🛠️ **Configuration:** set up record types, page layouts, Lightning record pages, validation rules, Flows and approval processes
+- 📈 **Reporting:** built reports and dashboards
+- 📊 **Data and delivery:** handled data migration and data quality with Data Loader, testing, releases and production support
 
-![Apex](https://img.shields.io/badge/Apex-C2410C?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-C2410C?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-C2410C?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-C2410C?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-C2410C?style=flat-square) ![REST](https://img.shields.io/badge/REST-C2410C?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-C2410C?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-C2410C?style=flat-square)
+![Apex](https://img.shields.io/badge/Apex-C2410C?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-C2410C?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-C2410C?style=flat-square) ![Flow](https://img.shields.io/badge/Flow-C2410C?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-C2410C?style=flat-square) ![REST](https://img.shields.io/badge/REST-C2410C?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-C2410C?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-C2410C?style=flat-square) ![Administration](https://img.shields.io/badge/Administration-C2410C?style=flat-square) ![Reports](https://img.shields.io/badge/Reports-C2410C?style=flat-square) ![Dashboards](https://img.shields.io/badge/Dashboards-C2410C?style=flat-square) ![Data Loader](https://img.shields.io/badge/Data%20Loader-C2410C?style=flat-square)
 
 ## <img src="assets/h-certs.svg" alt="Certifications" height="42">
 
@@ -92,6 +95,7 @@ Moving outage planning from a manual, legacy application to Salesforce, for plan
 | Area | Tools |
 |---|---|
 | **Development** | ![Apex](https://img.shields.io/badge/Apex-1D4ED8?style=flat-square) ![Lightning Web Components](https://img.shields.io/badge/Lightning%20Web%20Components-1D4ED8?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-1D4ED8?style=flat-square) ![Visualforce](https://img.shields.io/badge/Visualforce-1D4ED8?style=flat-square) ![SOQL](https://img.shields.io/badge/SOQL-1D4ED8?style=flat-square) ![SOSL](https://img.shields.io/badge/SOSL-1D4ED8?style=flat-square) |
+| **Administration** | ![Users and profiles](https://img.shields.io/badge/Users%20and%20profiles-0F766E?style=flat-square) ![Permission sets](https://img.shields.io/badge/Permission%20sets-0F766E?style=flat-square) ![Roles and sharing rules](https://img.shields.io/badge/Roles%20and%20sharing%20rules-0F766E?style=flat-square) ![Record types](https://img.shields.io/badge/Record%20types-0F766E?style=flat-square) ![Page layouts](https://img.shields.io/badge/Page%20layouts-0F766E?style=flat-square) ![Lightning App Builder](https://img.shields.io/badge/Lightning%20App%20Builder-0F766E?style=flat-square) ![Record pages](https://img.shields.io/badge/Record%20pages-0F766E?style=flat-square) ![Validation rules](https://img.shields.io/badge/Validation%20rules-0F766E?style=flat-square) ![Reports](https://img.shields.io/badge/Reports-0F766E?style=flat-square) ![Dashboards](https://img.shields.io/badge/Dashboards-0F766E?style=flat-square) ![Data Loader](https://img.shields.io/badge/Data%20Loader-0F766E?style=flat-square) |
 | **Automation** | ![Record-triggered Flows](https://img.shields.io/badge/Record--triggered%20Flows-6D28D9?style=flat-square) ![Screen Flows](https://img.shields.io/badge/Screen%20Flows-6D28D9?style=flat-square) ![Scheduled Flows](https://img.shields.io/badge/Scheduled%20Flows-6D28D9?style=flat-square) ![Approval processes](https://img.shields.io/badge/Approval%20processes-6D28D9?style=flat-square) |
 | **Clouds** | ![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-0369A1?style=flat-square) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-0369A1?style=flat-square) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-0369A1?style=flat-square) ![Field Service](https://img.shields.io/badge/Field%20Service-0369A1?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-0369A1?style=flat-square) ![Data 360 (Data Cloud)](https://img.shields.io/badge/Data%20360%20%28Data%20Cloud%29-0369A1?style=flat-square) ![Agentforce](https://img.shields.io/badge/Agentforce-0369A1?style=flat-square) |
 | **Integration** | ![REST](https://img.shields.io/badge/REST-0F766E?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-0F766E?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-0F766E?style=flat-square) ![PowerOn](https://img.shields.io/badge/PowerOn-0F766E?style=flat-square) ![SharePoint](https://img.shields.io/badge/SharePoint-0F766E?style=flat-square) ![Platform Events](https://img.shields.io/badge/Platform%20Events-0F766E?style=flat-square) ![Named Credentials](https://img.shields.io/badge/Named%20Credentials-0F766E?style=flat-square) |
