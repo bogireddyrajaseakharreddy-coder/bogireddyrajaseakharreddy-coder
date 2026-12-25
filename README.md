@@ -14,7 +14,13 @@
 
 </div>
 
-I design and build Salesforce applications end to end: data model, Apex services, Lightning Web Components, integrations and releases. My current focus is AI that works inside real business rules. It shows its evidence, stays within its permissions, and leaves the final decision to a person.
+👋 I'm a Salesforce Developer in Glasgow with **3 years 8 months** of experience building with Apex, Lightning Web Components, Flow and integrations.
+
+⚡ I currently work at **Clyde Ventures** on District Outage Planning (DOP), a project moving outage planning into Salesforce for **SP Energy Networks**. We automate outage approvals, generate the letters that warn customers before planned outages, and integrate Salesforce with PowerOn and SharePoint.
+
+🤖 Before that, I spent 3 years 6 months at **Smartwaves** in India on Salesforce AI and CPQ projects, including Salesforce to SAP integration.
+
+📩 **Hiring for a Salesforce role?** [Message me on LinkedIn](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) or [email me](mailto:bogireddysfdc@gmail.com).
 
 <p align="center">
 <img src="assets/s-years.svg" alt="3y 8m Salesforce experience" width="165">
