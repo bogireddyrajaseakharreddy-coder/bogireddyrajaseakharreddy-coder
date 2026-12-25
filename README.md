@@ -4,7 +4,7 @@
 
 ### Salesforce Developer · Agentforce · Data Cloud · AI
 
-📍 Glasgow, Scotland, UK &nbsp;·&nbsp; 💼 3.5 years in Salesforce &nbsp;·&nbsp; 🎓 MSc Advanced Computer Science with AI
+📍 Glasgow, Scotland, UK &nbsp;·&nbsp; 🎓 MSc Advanced Computer Science with AI
 
 [![LinkedIn: Connect](https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&labelColor=1B1464)](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397)
 [![Trailblazer: Double Star Ranger](https://img.shields.io/badge/Trailblazer-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464)](https://www.salesforce.com/trailblazer/brajaseakhar)
@@ -13,6 +13,13 @@
 </div>
 
 I design and build Salesforce applications end to end: data model, Apex services, Lightning Web Components, integrations and releases. My current focus is AI that works inside real business rules. It shows its evidence, stays within its permissions, and leaves the final decision to a person.
+
+<p align="center">
+<img src="assets/s-years.svg" alt="3.5 years in Salesforce" width="165">
+<img src="assets/s-certs.svg" alt="6 certifications earned" width="165">
+<img src="assets/s-super.svg" alt="17 Trailhead superbadges" width="165">
+<img src="assets/s-badges.svg" alt="210 Trailhead badges" width="165">
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%" height="8">
 
@@ -42,7 +49,7 @@ I design and build Salesforce applications end to end: data model, Apex services
 | **Platform Developer (Platform Developer I)** | ![Oct 2022](https://img.shields.io/badge/Oct%202022-C2410C?style=flat-square) |
 | **AI Associate** | ![Nov 2024 – Feb 2026](https://img.shields.io/badge/Nov%202024%20%E2%80%93%20Feb%202026-15803D?style=flat-square) |
 
-![Trailhead: Double Star Ranger](https://img.shields.io/badge/Trailhead-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464) ![Badges: 210](https://img.shields.io/badge/Badges-210-6D28D9?style=for-the-badge&labelColor=1B1464) ![Superbadges: 17](https://img.shields.io/badge/Superbadges-17-BE185D?style=for-the-badge&labelColor=1B1464) ![Points: 176,000+](https://img.shields.io/badge/Points-176%2C000%2B-C2410C?style=for-the-badge&labelColor=1B1464)
+![Trailhead: Double Star Ranger](https://img.shields.io/badge/Trailhead-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464) ![Points: 176,000+](https://img.shields.io/badge/Points-176%2C000%2B-C2410C?style=for-the-badge&labelColor=1B1464)
 
 **Superbadges include:** Apex Specialist · Developer Super Set · App Customization Specialist · Business Administration Specialist · Screen Flow Specialist · Approval Process Specialist
 
