@@ -1,28 +1,38 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hi, I'm Rajaseakhar Reddy Bogireddy" width="100%">
+<img src="assets/banner.svg" alt="Hi, I'm Rajaseakhar Reddy Bogireddy. Salesforce and AI, built to be trusted." width="100%">
 
 ### Salesforce Developer · Agentforce · Data Cloud · AI
 
-I build Salesforce solutions with Apex, LWC and Flow, and AI features that explain their answers and ask before they act.
-
 📍 Glasgow, Scotland, UK &nbsp;·&nbsp; 💼 3.5 years in Salesforce &nbsp;·&nbsp; 🎓 MSc Advanced Computer Science with AI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397)
-[![Trailblazer](https://img.shields.io/badge/Trailblazer-Double%20Star%20Ranger-00A1E0?style=for-the-badge)](https://www.salesforce.com/trailblazer/brajaseakhar)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge)](mailto:bogireddysfdc@gmail.com)
+[![LinkedIn: Connect](https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&labelColor=1B1464)](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397)
+[![Trailblazer: Double Star Ranger](https://img.shields.io/badge/Trailblazer-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464)](https://www.salesforce.com/trailblazer/brajaseakhar)
+[![Email: Contact me](https://img.shields.io/badge/Email-Contact%20me-BE185D?style=for-the-badge&labelColor=1B1464)](mailto:bogireddysfdc@gmail.com)
 
 </div>
 
+I design and build Salesforce applications end to end: data model, Apex services, Lightning Web Components, integrations and releases. My current focus is AI that works inside real business rules. It shows its evidence, stays within its permissions, and leaves the final decision to a person.
+
 <img src="assets/divider.svg" alt="" width="100%" height="8">
 
-## <img src="assets/h-featured.svg" alt="Featured project" height="42">
+## <img src="assets/h-principles.svg" alt="How I engineer" height="42">
 
-### ⚡ [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+- **Rules decide, AI explains.** Risk scores come from deterministic Apex, with a written reason for every point. The model explains a score and never changes it.
+- **Least privilege by default.** AI tools are allowlisted and run in user mode. In TrustLayer, an action with no matching policy is denied.
+- **People approve changes.** AI can only draft. A record changes after someone presses Confirm, and the audit trail shows who did.
+- **Built to fail safely.** If the AI service is down or returns a bad reply, the core workflow carries on with rules.
+- **Measured, not assumed.** Automated tests, a scored AI evaluation set and release gates come before any claim.
 
-**A Salesforce-native AI operations assistant for utilities.** It scores grid asset risk, triages overdue customer cases and answers questions with cited evidence. It proposes actions, and a person decides.
+## <img src="assets/h-work.svg" alt="Selected work" height="42">
 
-[![GridMind AI console showing asset risk scores](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/01-console.jpg)](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+### [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+
+**A Salesforce-native AI operations assistant for utilities.**
+
+**Problem:** operations teams have to spot failing grid assets and overdue customer cases early, and be able to justify every action they take.
+
+**Solution:** sensor events arrive through Platform Events, get an explainable risk score and become proposed maintenance requests. A multi-agent chat answers questions with cited evidence.
 
 <p align="center">
 <img src="assets/s-apex.svg" alt="90 / 90 Apex tests passing" width="165">
@@ -31,10 +41,16 @@ I build Salesforce solutions with Apex, LWC and Flow, and AI features that expla
 <img src="assets/s-events.svg" alt="200 sensor events in one transaction" width="165">
 </p>
 
-- **Multi-agent chat:** a supervisor agent routes each question to specialist agents, and every answer shows its trace.
-- **RAG with citations:** answers come only from approved documents, or it says there is no approved source.
-- **Safety by design:** control requests and prompt injections are refused, and changes need a person to confirm.
-- **Agentforce agent:** summarises risk and pending approvals with read-only actions.
+<p align="center"><img src="assets/arch-gridmind.svg" alt="GridMind AI architecture: safety gate, supervisor agent, six specialist agents, response validator, then an answer with sources or a draft that needs confirmation" width="680"></p>
+
+**Design decisions**
+
+- **Safety gate before the model.** Control requests and raw database queries are refused before any AI call, so the first line of defence is code, not a prompt.
+- **Retrieval with a threshold.** Answers cite approved documents only. If nothing relevant is found, the assistant says so.
+- **Traceable answers.** Each one stores a correlation ID, prompt version, model version and confidence.
+- **Bulk-safe ingestion.** Duplicate events are ignored, and invalid ones are rejected and audited.
+
+<a href="https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai"><img src="https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/01-console.jpg" alt="GridMind AI console showing asset risk scores"></a>
 
 <table>
 <tr>
@@ -43,15 +59,34 @@ I build Salesforce solutions with Apex, LWC and Flow, and AI features that expla
 </tr>
 </table>
 
-![Apex](https://img.shields.io/badge/Apex-6D28D9?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-6D28D9?style=flat-square) ![Platform Events](https://img.shields.io/badge/Platform%20Events-6D28D9?style=flat-square) ![Agentforce](https://img.shields.io/badge/Agentforce-6D28D9?style=flat-square) ![Salesforce Models API](https://img.shields.io/badge/Salesforce%20Models%20API-6D28D9?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-6D28D9?style=flat-square)
+![Apex](https://img.shields.io/badge/Apex-6D28D9?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-6D28D9?style=flat-square) ![Platform Events](https://img.shields.io/badge/Platform%20Events-6D28D9?style=flat-square) ![Agentforce](https://img.shields.io/badge/Agentforce-6D28D9?style=flat-square) ![Salesforce Models API](https://img.shields.io/badge/Salesforce%20Models%20API-6D28D9?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-6D28D9?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-6D28D9?style=flat-square)
 
 <sub>Prototype built in a Developer Edition org with synthetic data.</sub>
 
-## <img src="assets/h-more.svg" alt="More projects" height="42">
+### [TrustLayer AI](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai)
 
-- 🛡️ **[TrustLayer AI](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai):** a policy gateway that allows, denies or escalates AI-agent tool calls before they run. 51 backend and 14 Apex tests passing. <br>![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square) ![Apex](https://img.shields.io/badge/Apex-0F766E?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-0F766E?style=flat-square)
-- 🤖 **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. <br>![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1D4ED8?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-1D4ED8?style=flat-square)
-- 🐕 **Dog Emotion Detection:** a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. <br>![TensorFlow](https://img.shields.io/badge/TensorFlow-C2410C?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-C2410C?style=flat-square)
+**A policy gateway that checks what an AI agent wants to do before it does it.**
+
+**Problem:** AI agents can now send emails, issue refunds and read customer data. One bad prompt can leak data or move money.
+
+**Solution:** every tool call is scanned, risk scored and matched to policy, then allowed, denied or sent to a person.
+
+<p align="center"><img src="assets/arch-trustlayer.svg" alt="TrustLayer AI architecture: authenticate, scan, score risk and match policies, then allow, ask for approval or deny, with everything audited" width="680"></p>
+
+**Design decisions**
+
+- **Approvals can go stale.** An approval is checked again when the action runs, and is rejected if the policies have changed.
+- **One approval, one use.** Salesforce consumes each authorisation atomically and acts only on the approved arguments.
+- **Secrets never reach storage.** Credentials and personal data are masked first, and a request containing a secret is denied.
+
+**Tested:** 51 backend tests and 14 Apex tests passing.
+
+![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-0F766E?style=flat-square) ![Apex](https://img.shields.io/badge/Apex-0F766E?style=flat-square) ![LWC](https://img.shields.io/badge/LWC-0F766E?style=flat-square) ![Named Credentials](https://img.shields.io/badge/Named%20Credentials-0F766E?style=flat-square)
+
+### Also building
+
+- **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. ![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1D4ED8?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-1D4ED8?style=flat-square)
+- **Dog Emotion Detection:** a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. ![TensorFlow](https://img.shields.io/badge/TensorFlow-C2410C?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-C2410C?style=flat-square)
 
 ## <img src="assets/h-experience.svg" alt="Experience" height="42">
 
@@ -63,9 +98,9 @@ I build Salesforce solutions with Apex, LWC and Flow, and AI features that expla
 - Built REST and SOAP integrations, including Salesforce to SAP
 - Handled administration, data migration and data quality, user support and releases
 
-## <img src="assets/h-certs.svg" alt="Salesforce certifications" height="42">
+## <img src="assets/h-certs.svg" alt="Certifications" height="42">
 
-| Certification | Date |
+| Salesforce certification | Date |
 |---|---|
 | **Data 360 Consultant (formerly Data Cloud Consultant)** | ![Jan 2025](https://img.shields.io/badge/Jan%202025-1D4ED8?style=flat-square) |
 | **Agentforce Specialist (formerly AI Specialist)** | ![Nov 2024](https://img.shields.io/badge/Nov%202024-6D28D9?style=flat-square) |
@@ -80,7 +115,7 @@ I build Salesforce solutions with Apex, LWC and Flow, and AI features that expla
 
 [See them all on my Trailblazer profile →](https://www.salesforce.com/trailblazer/brajaseakhar)
 
-## <img src="assets/h-skills.svg" alt="Skills" height="42">
+## <img src="assets/h-skills.svg" alt="Technical toolkit" height="42">
 
 | Area | Tools |
 |---|---|
