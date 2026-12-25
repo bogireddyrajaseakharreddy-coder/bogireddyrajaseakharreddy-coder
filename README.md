@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Hi, I'm Rajaseakhar Reddy Bogireddy. Salesforce Developer and Admin. Sales Cloud, Service Cloud, Experience Cloud, CPQ, Field Service, Data 360, Agentforce and Copado." width="100%">
+<img src="assets/cloud-banner.svg" alt="Hi, I'm Rajaseakhar Reddy Bogireddy. Salesforce Developer and Admin. Sales Cloud, Service Cloud, Experience Cloud, CPQ, Field Service, Data 360, Agentforce and Copado." width="100%">
 
 ### Salesforce Developer & Administrator · Agentforce · Data 360 · AI
 
