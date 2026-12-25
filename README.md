@@ -1,18 +1,111 @@
-# 💫 About Me:
-<div align="center"><br><br>👋 <b>Hi, I'm Rajaseakhar Reddy Bogireddy</b><br><br>☁️ <b>Salesforce Developer | Agentforce | Salesforce AI | CRM Development & Automation</b><br><br>Salesforce Developer with 3+ years of experience in Salesforce development, administration,<br>customization, automation, integrations and AI-powered CRM solutions.<br><br>Passionate about building scalable Salesforce solutions using Salesforce Development,<br>Agentforce, Data Cloud and intelligent automation.<br><br></div><br><br><b>👨‍💻 About Me</b><br><br>💼 3+ Years Salesforce Experience &nbsp; ☁️ Sales Cloud & Service Cloud &nbsp; 📦 Salesforce CPQ & Data Cloud  <br>🤖 Agentforce & Salesforce AI &nbsp; ⚡ Apex, LWC, Aura & Flows &nbsp; 🔗 REST & SOAP APIs  <br>🗄️ SQL, SOQL & SOSL &nbsp; 🛠️ VS Code, Salesforce CLI, Git, GitHub & Postman  <br>🎓 MSc Advanced Computer Science with Artificial Intelligence — University of Strathclyde<br><br><b>☁️ Salesforce Skills</b><br><br>⚡ Apex Development &nbsp; 🔥 Apex Triggers &nbsp; 🧩 Lightning Web Components (LWC) &nbsp; 🔷 Aura Components  <br>📄 Visualforce &nbsp; 🔄 Salesforce Flows &nbsp; 🖥️ Screen Flows &nbsp; ⚙️ Record-Triggered Flows  <br>✅ Validation Rules &nbsp; 🔐 Approval Processes &nbsp; 🗂️ Custom Objects & Fields &nbsp; 📝 Custom Metadata  <br>⚙️ Custom Settings &nbsp; 📦 Order Management &nbsp; 🎨 SLDS<br><br>☁️ Sales Cloud &nbsp; 🛠️ Service Cloud &nbsp; 📦 Salesforce CPQ &nbsp; 🌐 Salesforce Data Cloud &nbsp; 🤖 Agentforce<br><br>👤 User Management &nbsp; 🔐 Profiles & Permission Sets &nbsp; 👥 Roles & Sharing  <br>📐 Page Layouts &nbsp; 🏷️ Record Types &nbsp; 📊 Reports & Dashboards  <br>📧 Email Services &nbsp; 💾 Data Management &nbsp; 🔄 Automation<br><br><b>🔗 Integration & APIs</b><br><br>🌐 REST API &nbsp; 🔌 SOAP API &nbsp; 📋 WSDL &nbsp; 🔗 Third-Party API Integration  <br>☁️ Salesforce Integration &nbsp; 🔄 Data Integration &nbsp; 📤 Data Migration &nbsp; 🧪 API Testing<br><br><b>💻 Languages & Data</b><br><br>⚡ Apex &nbsp; 🟨 JavaScript &nbsp; ☕ Java &nbsp; 🌐 HTML5 &nbsp; 🎨 CSS3 &nbsp; 🗄️ SQL  <br>🔎 SOQL &nbsp; 🔍 SOSL &nbsp; 🎨 SLDS<br><br><b>🛠️ Tools & Technologies</b><br><br>💻 VS Code &nbsp; ⚡ Salesforce CLI &nbsp; 🧩 Salesforce Extension Pack &nbsp; ⚡ Lightning Studio  <br>🛠️ Developer Console &nbsp; 🔧 Workbench &nbsp; 📦 Data Loader &nbsp; 🔍 Salesforce Inspector  <br>🎓 Salesforce Trailhead &nbsp; 📮 Postman &nbsp; 🌐 Chrome DevTools  <br>🌿 Git &nbsp; 🐙 GitHub<br><br><b>🤖 AI & Emerging Technologies</b><br><br>🤖 Salesforce Agentforce &nbsp; ☁️ Salesforce Data Cloud &nbsp; 🧠 Salesforce AI  <br>✨ Generative AI &nbsp; 💡 AI-Powered CRM &nbsp; ⚙️ Intelligent Automation  <br>🧠 AI Agents &nbsp; 🪄 Prompt Engineering<br><br><b>🏆 Salesforce Certifications</b><br><br>🏅 Platform Developer I &nbsp; 🏅 Salesforce Administrator &nbsp; 🏅 Platform App Builder  <br>🏅 Data Cloud Consultant &nbsp; 🏅 Salesforce AI Associate &nbsp; 🏅 Salesforce AI Specialist<br><br><b>🌟 Salesforce Trailblazer</b><br><br>🎓 <a href="https://www.salesforce.com/trailblazer/brajaseakhar">View My Salesforce Trailblazer Profile</a><br><br><b>🚀 Current Focus</b><br><br>🤖 Agentforce &nbsp; ☁️ Data Cloud &nbsp; 🧠 Generative AI &nbsp; ⚡ AI-Powered CRM  <br>🔄 Intelligent Automation &nbsp; 💻 Advanced Salesforce Development &nbsp; 🔗 Salesforce Integrations<br><br><b>📂 Featured Projects</b><br><br>☁️ <b>DXP Operations — Salesforce CPQ</b><br><br>Salesforce CPQ project focused on CPQ operations, configuration and testing within Salesforce.<br><br>📦 Salesforce CPQ &nbsp; ⚙️ Configuration &nbsp; 🧪 Testing &nbsp; ☁️ Salesforce CRM<br><br>🔗 <a href="https://github.com/bogireddyrajaseakharreddy-coder/DXP-Operations-Salesforce-Test">View Project on GitHub</a><br><br>🐕 <b>Dog Emotion Detection</b><br><br>Deep learning project comparing EfficientNet with a YOLOv8-enhanced object-localisation pipeline<br>for canine emotion recognition.<br><br>🐍 Python &nbsp; 🧠 TensorFlow &nbsp; ⚡ EfficientNet &nbsp; 🎯 YOLOv8 &nbsp; 👁️ Computer Vision<br><br>☁️ <b>Salesforce Development Projects</b><br><br>⚡ Apex Development &nbsp; 🧩 Lightning Web Components &nbsp; 🔄 Salesforce Flows  <br>☁️ Sales Cloud &nbsp; 🛠️ Service Cloud &nbsp; 📦 Salesforce CPQ  <br>🌐 REST API Integrations &nbsp; ⚙️ Salesforce Automation<br><br><b>🎓 Education</b><br><br>🎓 <b>MSc Advanced Computer Science with Artificial Intelligence</b><br><br>University of Strathclyde, United Kingdom 🇬🇧<br><br><b>🤝 Let's Connect</b><br><br>💼 <a href="https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397">LinkedIn</a><br>&nbsp;&nbsp; 🎓 <a href="https://www.salesforce.com/trailblazer/brajaseakhar">Trailblazer</a><br>&nbsp;&nbsp; 🐙 <a href="https://github.com/bogireddyrajaseakharreddy">GitHub</a><br><br>📧 bogireddysfdc@gmail.com<br><br><div align="center"><br><br>⭐ <b>Thanks for visiting my profile!</b><br><br></div>
+<div align="center">
 
+# Hi, I'm Rajaseakhar Reddy Bogireddy 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bogireddysfdc@gmail.com) 
+### Salesforce Developer · Agentforce · Data Cloud · AI
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bogireddyrajaseakharreddy-coder&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build Salesforce solutions with Apex, LWC and Flow, and AI features that explain their answers and ask before they act.
+
+📍 Glasgow, Scotland, UK &nbsp;·&nbsp; 💼 3.5 years in Salesforce &nbsp;·&nbsp; 🎓 MSc Advanced Computer Science with AI
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397)
+[![Trailblazer](https://img.shields.io/badge/Trailblazer-Double%20Star%20Ranger-00A1E0?style=for-the-badge)](https://www.salesforce.com/trailblazer/brajaseakhar)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge)](mailto:bogireddysfdc@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=bogireddyrajaseakharreddy-coder&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+
+[![GridMind AI console](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/gridmind-ai/HEAD/docs/screenshots/01-console.jpg)](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
+
+A Salesforce-native AI operations assistant for utilities. It scores grid asset risk, proposes maintenance for a supervisor to approve, and answers questions with cited evidence.
+
+- Multi-agent chat with RAG citations, plus an Agentforce agent
+- 90 Apex tests passing, 68/68 AI evaluation cases passed
+- Prototype on synthetic data
+
+`Apex` `LWC` `Platform Events` `Agentforce` `Claude`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [TrustLayer AI](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai)
+
+[![TrustLayer AI dashboard](https://raw.githubusercontent.com/bogireddyrajaseakharreddy-coder/trustlayer-ai/HEAD/docs/screenshots/01_overview.png)](https://github.com/bogireddyrajaseakharreddy-coder/trustlayer-ai)
+
+A policy gateway for AI-agent tool calls. Every action is allowed, denied or sent to a human before it runs, and every step is audited.
+
+- Risk scoring, PII masking and one-time approvals
+- 51 backend tests and 14 Apex tests passing
+- Reviewers can approve inside Salesforce
+
+`Python` `FastAPI` `SQLite` `Apex` `LWC`
+
+</td>
+</tr>
+</table>
+
+**Also**
+
+- 🤖 **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. `Python` `LangGraph` `Next.js`
+- 🐕 **Dog Emotion Detection**: a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. `TensorFlow` `YOLOv8`
+
+## 💼 Experience
+
+**Salesforce Developer** · Clyde Ventures, United Kingdom
+
+**Salesforce Administrator & Developer** · Smartwaves Innovations Private Limited, India
+
+- Worked on Salesforce AI and CPQ projects using Apex, LWC, Aura and Flow
+- Built REST and SOAP integrations, including Salesforce to SAP
+- Handled administration, data migration and data quality, user support and releases
+
+## 🏅 Salesforce certifications
+
+| Certification | Date |
+|---|---|
+| Data 360 Consultant (formerly Data Cloud Consultant) | Jan 2025 |
+| Agentforce Specialist (formerly AI Specialist) | Nov 2024 |
+| Platform Administrator | Feb 2024 |
+| Platform App Builder | Mar 2023 |
+| Platform Developer (Platform Developer I) | Oct 2022 |
+| AI Associate | Nov 2024 – Feb 2026 |
+
+**Trailhead:** Double Star Ranger · 210 badges · 17 superbadges · 176,000+ points
+
+**Superbadges include:** Apex Specialist · Developer Super Set · App Customization Specialist · Business Administration Specialist · Screen Flow Specialist · Approval Process Specialist
+
+[See them all on my Trailblazer profile →](https://www.salesforce.com/trailblazer/brajaseakhar)
+
+## 🛠️ Skills
+
+| Area | Tools |
+|---|---|
+| **Development** | Apex, Lightning Web Components, Aura, Visualforce, SOQL, SOSL |
+| **Automation** | Record-triggered, screen and scheduled Flows, approval processes |
+| **Clouds** | Sales, Service, Experience, CPQ, Data 360 (Data Cloud), Agentforce |
+| **Integration** | REST, SOAP, SAP, Platform Events, Named Credentials |
+| **DevOps** | Git, Salesforce CLI, Copado, Jenkins, ANT, Bitbucket |
+| **AI** | AI agents, RAG, prompt engineering, evaluation, human approval |
+| **Languages** | Apex, JavaScript, Python, Java, SQL, HTML, CSS |
+
+## 🎓 Education
+
+- **MSc Advanced Computer Science with Artificial Intelligence**, University of Strathclyde, Glasgow
+- **B.Tech**, Jawaharlal Nehru Technological University, India
+
+---
+
+<div align="center">
+
+**Working on Salesforce or AI agents? [Let's connect on LinkedIn](https://www.linkedin.com/in/raja-seakhar-reddy-bogireddy-60a17b397).**
+
+</div>
