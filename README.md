@@ -16,15 +16,51 @@ I design and build Salesforce applications end to end: data model, Apex services
 
 <img src="assets/divider.svg" alt="" width="100%" height="8">
 
-## <img src="assets/h-principles.svg" alt="How I engineer" height="42">
+## <img src="assets/h-experience.svg" alt="Salesforce experience" height="42">
 
-- **Rules decide, AI explains.** Risk scores come from deterministic Apex, with a written reason for every point. The model explains a score and never changes it.
-- **Least privilege by default.** AI tools are allowlisted and run in user mode. In TrustLayer, an action with no matching policy is denied.
-- **People approve changes.** AI can only draft. A record changes after someone presses Confirm, and the audit trail shows who did.
-- **Built to fail safely.** If the AI service is down or returns a bad reply, the core workflow carries on with rules.
-- **Measured, not assumed.** Automated tests, a scored AI evaluation set and release gates come before any claim.
+**Salesforce Developer** · Clyde Ventures, United Kingdom
+<br><sub>Client project: a UK electricity network company</sub>
 
-## <img src="assets/h-work.svg" alt="Selected work" height="42">
+- Building Salesforce features for creating and recording outages
+- Integrating Salesforce with operational systems and SharePoint to bring in outage data
+- Releasing changes from the development sandbox to UAT through a Copado CI/CD pipeline
+
+**Salesforce Administrator & Developer** · Smartwaves Innovations Private Limited, India
+
+- Worked on Salesforce AI and CPQ projects using Apex, LWC, Aura and Flow
+- Built REST and SOAP integrations, including Salesforce to SAP
+- Handled administration, data migration and data quality, user support and releases
+
+## <img src="assets/h-certs.svg" alt="Salesforce certifications" height="42">
+
+| Salesforce certification | Date |
+|---|---|
+| **Data 360 Consultant (formerly Data Cloud Consultant)** | ![Jan 2025](https://img.shields.io/badge/Jan%202025-1D4ED8?style=flat-square) |
+| **Agentforce Specialist (formerly AI Specialist)** | ![Nov 2024](https://img.shields.io/badge/Nov%202024-6D28D9?style=flat-square) |
+| **Platform Administrator** | ![Feb 2024](https://img.shields.io/badge/Feb%202024-0F766E?style=flat-square) |
+| **Platform App Builder** | ![Mar 2023](https://img.shields.io/badge/Mar%202023-BE185D?style=flat-square) |
+| **Platform Developer (Platform Developer I)** | ![Oct 2022](https://img.shields.io/badge/Oct%202022-C2410C?style=flat-square) |
+| **AI Associate** | ![Nov 2024 – Feb 2026](https://img.shields.io/badge/Nov%202024%20%E2%80%93%20Feb%202026-15803D?style=flat-square) |
+
+![Trailhead: Double Star Ranger](https://img.shields.io/badge/Trailhead-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464) ![Badges: 210](https://img.shields.io/badge/Badges-210-6D28D9?style=for-the-badge&labelColor=1B1464) ![Superbadges: 17](https://img.shields.io/badge/Superbadges-17-BE185D?style=for-the-badge&labelColor=1B1464) ![Points: 176,000+](https://img.shields.io/badge/Points-176%2C000%2B-C2410C?style=for-the-badge&labelColor=1B1464)
+
+**Superbadges include:** Apex Specialist · Developer Super Set · App Customization Specialist · Business Administration Specialist · Screen Flow Specialist · Approval Process Specialist
+
+[See them all on my Trailblazer profile →](https://www.salesforce.com/trailblazer/brajaseakhar)
+
+## <img src="assets/h-skills.svg" alt="Salesforce and technical skills" height="42">
+
+| Area | Tools |
+|---|---|
+| **Development** | ![Apex](https://img.shields.io/badge/Apex-1D4ED8?style=flat-square) ![Lightning Web Components](https://img.shields.io/badge/Lightning%20Web%20Components-1D4ED8?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-1D4ED8?style=flat-square) ![Visualforce](https://img.shields.io/badge/Visualforce-1D4ED8?style=flat-square) ![SOQL](https://img.shields.io/badge/SOQL-1D4ED8?style=flat-square) ![SOSL](https://img.shields.io/badge/SOSL-1D4ED8?style=flat-square) |
+| **Automation** | ![Record-triggered Flows](https://img.shields.io/badge/Record--triggered%20Flows-6D28D9?style=flat-square) ![Screen Flows](https://img.shields.io/badge/Screen%20Flows-6D28D9?style=flat-square) ![Scheduled Flows](https://img.shields.io/badge/Scheduled%20Flows-6D28D9?style=flat-square) ![Approval processes](https://img.shields.io/badge/Approval%20processes-6D28D9?style=flat-square) |
+| **Clouds** | ![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-0369A1?style=flat-square) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-0369A1?style=flat-square) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-0369A1?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-0369A1?style=flat-square) ![Data 360 (Data Cloud)](https://img.shields.io/badge/Data%20360%20%28Data%20Cloud%29-0369A1?style=flat-square) ![Agentforce](https://img.shields.io/badge/Agentforce-0369A1?style=flat-square) |
+| **Integration** | ![REST](https://img.shields.io/badge/REST-0F766E?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-0F766E?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-0F766E?style=flat-square) ![Platform Events](https://img.shields.io/badge/Platform%20Events-0F766E?style=flat-square) ![Named Credentials](https://img.shields.io/badge/Named%20Credentials-0F766E?style=flat-square) |
+| **DevOps** | ![Git](https://img.shields.io/badge/Git-C2410C?style=flat-square) ![Salesforce CLI](https://img.shields.io/badge/Salesforce%20CLI-C2410C?style=flat-square) ![Copado](https://img.shields.io/badge/Copado-C2410C?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-C2410C?style=flat-square) ![ANT](https://img.shields.io/badge/ANT-C2410C?style=flat-square) ![Bitbucket](https://img.shields.io/badge/Bitbucket-C2410C?style=flat-square) |
+| **AI** | ![AI agents](https://img.shields.io/badge/AI%20agents-BE185D?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-BE185D?style=flat-square) ![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-BE185D?style=flat-square) ![Evaluation](https://img.shields.io/badge/Evaluation-BE185D?style=flat-square) ![Human approval](https://img.shields.io/badge/Human%20approval-BE185D?style=flat-square) |
+| **Languages** | ![Apex](https://img.shields.io/badge/Apex-15803D?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-15803D?style=flat-square) ![Python](https://img.shields.io/badge/Python-15803D?style=flat-square) ![Java](https://img.shields.io/badge/Java-15803D?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-15803D?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-15803D?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-15803D?style=flat-square) |
+
+## <img src="assets/h-work.svg" alt="Projects" height="42">
 
 ### [GridMind AI](https://github.com/bogireddyrajaseakharreddy-coder/gridmind-ai)
 
@@ -88,44 +124,13 @@ I design and build Salesforce applications end to end: data model, Apex services
 - **[AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main)** (in development): a finance copilot for small businesses, with double-entry accounting and AI agents. ![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-1D4ED8?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-1D4ED8?style=flat-square)
 - **Dog Emotion Detection:** a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline. ![TensorFlow](https://img.shields.io/badge/TensorFlow-C2410C?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-C2410C?style=flat-square)
 
-## <img src="assets/h-experience.svg" alt="Experience" height="42">
+## <img src="assets/h-principles.svg" alt="How I engineer" height="42">
 
-**Salesforce Developer** · Clyde Ventures, United Kingdom
-
-**Salesforce Administrator & Developer** · Smartwaves Innovations Private Limited, India
-
-- Worked on Salesforce AI and CPQ projects using Apex, LWC, Aura and Flow
-- Built REST and SOAP integrations, including Salesforce to SAP
-- Handled administration, data migration and data quality, user support and releases
-
-## <img src="assets/h-certs.svg" alt="Certifications" height="42">
-
-| Salesforce certification | Date |
-|---|---|
-| **Data 360 Consultant (formerly Data Cloud Consultant)** | ![Jan 2025](https://img.shields.io/badge/Jan%202025-1D4ED8?style=flat-square) |
-| **Agentforce Specialist (formerly AI Specialist)** | ![Nov 2024](https://img.shields.io/badge/Nov%202024-6D28D9?style=flat-square) |
-| **Platform Administrator** | ![Feb 2024](https://img.shields.io/badge/Feb%202024-0F766E?style=flat-square) |
-| **Platform App Builder** | ![Mar 2023](https://img.shields.io/badge/Mar%202023-BE185D?style=flat-square) |
-| **Platform Developer (Platform Developer I)** | ![Oct 2022](https://img.shields.io/badge/Oct%202022-C2410C?style=flat-square) |
-| **AI Associate** | ![Nov 2024 – Feb 2026](https://img.shields.io/badge/Nov%202024%20%E2%80%93%20Feb%202026-15803D?style=flat-square) |
-
-![Trailhead: Double Star Ranger](https://img.shields.io/badge/Trailhead-Double%20Star%20Ranger-0369A1?style=for-the-badge&labelColor=1B1464) ![Badges: 210](https://img.shields.io/badge/Badges-210-6D28D9?style=for-the-badge&labelColor=1B1464) ![Superbadges: 17](https://img.shields.io/badge/Superbadges-17-BE185D?style=for-the-badge&labelColor=1B1464) ![Points: 176,000+](https://img.shields.io/badge/Points-176%2C000%2B-C2410C?style=for-the-badge&labelColor=1B1464)
-
-**Superbadges include:** Apex Specialist · Developer Super Set · App Customization Specialist · Business Administration Specialist · Screen Flow Specialist · Approval Process Specialist
-
-[See them all on my Trailblazer profile →](https://www.salesforce.com/trailblazer/brajaseakhar)
-
-## <img src="assets/h-skills.svg" alt="Technical toolkit" height="42">
-
-| Area | Tools |
-|---|---|
-| **Development** | ![Apex](https://img.shields.io/badge/Apex-1D4ED8?style=flat-square) ![Lightning Web Components](https://img.shields.io/badge/Lightning%20Web%20Components-1D4ED8?style=flat-square) ![Aura](https://img.shields.io/badge/Aura-1D4ED8?style=flat-square) ![Visualforce](https://img.shields.io/badge/Visualforce-1D4ED8?style=flat-square) ![SOQL](https://img.shields.io/badge/SOQL-1D4ED8?style=flat-square) ![SOSL](https://img.shields.io/badge/SOSL-1D4ED8?style=flat-square) |
-| **Automation** | ![Record-triggered Flows](https://img.shields.io/badge/Record--triggered%20Flows-6D28D9?style=flat-square) ![Screen Flows](https://img.shields.io/badge/Screen%20Flows-6D28D9?style=flat-square) ![Scheduled Flows](https://img.shields.io/badge/Scheduled%20Flows-6D28D9?style=flat-square) ![Approval processes](https://img.shields.io/badge/Approval%20processes-6D28D9?style=flat-square) |
-| **Clouds** | ![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-0369A1?style=flat-square) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-0369A1?style=flat-square) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-0369A1?style=flat-square) ![CPQ](https://img.shields.io/badge/CPQ-0369A1?style=flat-square) ![Data 360 (Data Cloud)](https://img.shields.io/badge/Data%20360%20%28Data%20Cloud%29-0369A1?style=flat-square) ![Agentforce](https://img.shields.io/badge/Agentforce-0369A1?style=flat-square) |
-| **Integration** | ![REST](https://img.shields.io/badge/REST-0F766E?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-0F766E?style=flat-square) ![SAP](https://img.shields.io/badge/SAP-0F766E?style=flat-square) ![Platform Events](https://img.shields.io/badge/Platform%20Events-0F766E?style=flat-square) ![Named Credentials](https://img.shields.io/badge/Named%20Credentials-0F766E?style=flat-square) |
-| **DevOps** | ![Git](https://img.shields.io/badge/Git-C2410C?style=flat-square) ![Salesforce CLI](https://img.shields.io/badge/Salesforce%20CLI-C2410C?style=flat-square) ![Copado](https://img.shields.io/badge/Copado-C2410C?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-C2410C?style=flat-square) ![ANT](https://img.shields.io/badge/ANT-C2410C?style=flat-square) ![Bitbucket](https://img.shields.io/badge/Bitbucket-C2410C?style=flat-square) |
-| **AI** | ![AI agents](https://img.shields.io/badge/AI%20agents-BE185D?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-BE185D?style=flat-square) ![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-BE185D?style=flat-square) ![Evaluation](https://img.shields.io/badge/Evaluation-BE185D?style=flat-square) ![Human approval](https://img.shields.io/badge/Human%20approval-BE185D?style=flat-square) |
-| **Languages** | ![Apex](https://img.shields.io/badge/Apex-15803D?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-15803D?style=flat-square) ![Python](https://img.shields.io/badge/Python-15803D?style=flat-square) ![Java](https://img.shields.io/badge/Java-15803D?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-15803D?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-15803D?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-15803D?style=flat-square) |
+- **Rules decide, AI explains.** Risk scores come from deterministic Apex, with a written reason for every point. The model explains a score and never changes it.
+- **Least privilege by default.** AI tools are allowlisted and run in user mode. In TrustLayer, an action with no matching policy is denied.
+- **People approve changes.** AI can only draft. A record changes after someone presses Confirm, and the audit trail shows who did.
+- **Built to fail safely.** If the AI service is down or returns a bad reply, the core workflow carries on with rules.
+- **Measured, not assumed.** Automated tests, a scored AI evaluation set and release gates come before any claim.
 
 ## <img src="assets/h-education.svg" alt="Education" height="42">
 
