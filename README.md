@@ -33,11 +33,16 @@ I design and build Salesforce applications end to end: data model, Apex services
 
 **Project: District Outage Planning (DOP)** · United Kingdom
 
-- Building features for creating outages with Apex, Java and JavaScript
-- Working across Sales Cloud, Service Cloud, Field Service (FSL) and Experience Cloud
-- Integrating Salesforce with PowerOn and SharePoint through REST and SOAP APIs to bring in outage data
-- Releasing changes from the development sandbox to UAT through Copado CI/CD pipelines
-- Tracking work in Jira and writing project documentation in Confluence
+Moving outage planning from a manual, legacy application to Salesforce, for planned maintenance and for unplanned events such as storms.
+
+- **Outage management:** building planned and unplanned outage creation with automated approvals, using Apex, Java and JavaScript
+- **Customer letters:** generating letters in Salesforce that warn homes and businesses before a planned outage, each matched to the right template
+- **Priority customers:** covering people on the Priority Services Register (PSR), such as those with health conditions, older people and families with young children
+- **Integration:** bringing in outage data from PowerOn through middleware, along with customer data, over REST and SOAP APIs
+- **Document storage:** saving letters to SharePoint to keep Salesforce storage costs down
+- **Platform and delivery:** Sales Cloud, Service Cloud, Field Service (FSL) and Experience Cloud, released through Copado CI/CD pipelines, with Jira and Confluence
+
+<p align="center"><img src="assets/flow-dop.svg" alt="Outage process: planned or unplanned outage, created in Salesforce, approved, customer letters generated, letters saved to SharePoint" width="560"></p>
 
 ![Apex](https://img.shields.io/badge/Apex-0F766E?style=flat-square) ![Java](https://img.shields.io/badge/Java-0F766E?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=flat-square) ![Sales Cloud](https://img.shields.io/badge/Sales%20Cloud-0F766E?style=flat-square) ![Service Cloud](https://img.shields.io/badge/Service%20Cloud-0F766E?style=flat-square) ![Field Service](https://img.shields.io/badge/Field%20Service-0F766E?style=flat-square) ![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-0F766E?style=flat-square) ![REST](https://img.shields.io/badge/REST-0F766E?style=flat-square) ![SOAP](https://img.shields.io/badge/SOAP-0F766E?style=flat-square) ![PowerOn](https://img.shields.io/badge/PowerOn-0F766E?style=flat-square) ![SharePoint](https://img.shields.io/badge/SharePoint-0F766E?style=flat-square) ![Copado](https://img.shields.io/badge/Copado-0F766E?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-0F766E?style=flat-square) ![Confluence](https://img.shields.io/badge/Confluence-0F766E?style=flat-square)
 
