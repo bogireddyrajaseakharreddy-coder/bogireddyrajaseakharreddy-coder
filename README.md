@@ -30,7 +30,7 @@ Reads a tenant's repair message, suggests the repair type and urgency, and sends
 
 ### Also
 
-- [AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main), early development: a finance app for small businesses. Python, FastAPI and Next.js, with a LangGraph assistant planned.
+- [AI CFO Platform](https://github.com/bogireddyrajaseakharreddy-coder/ai-cfo-platform-main): invoices, payments and double-entry books for small businesses, with a read-only LangGraph assistant. Built with Python, FastAPI, PostgreSQL and Next.js. 51 API tests.
 - Dog Emotion Detection: a deep learning study comparing EfficientNet with a YOLOv8-enhanced pipeline.
 
 ## Experience
